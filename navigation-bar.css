@@ -1,0 +1,56 @@
+.old-bar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #f1f1f1;
+}
+
+
+
+.old-bar li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+
+
+
+/* Change the link and background color on hover */
+.old-bar li a:hover {
+  background-color: #555555;
+  color: white;
+}
+
+.new-bar{
+  width: 500px;
+  background-color: burlywood;  
+  margin: 0;
+  padding-inline-start: 0;  
+}
+
+.horizontal{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: tomato;
+}
+
+.horizontal li{
+  float: left;
+}
+
+.horizontal li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.horizontal li a:hover {
+  background-color: #111111;
+}
